@@ -1184,3 +1184,501 @@ body {
     }
 
 }
+
+/* =========================================================
+   TEACHER MANAGEMENT SUBMENU
+   ========================================================= */
+
+.teacher-menu {
+    padding: 0 !important;
+}
+
+
+/* MAIN TEACHER MANAGEMENT BUTTON */
+
+.teacher-menu-header {
+
+    padding: 22px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+.teacher-menu-header:hover {
+
+    background: #2563EB;
+
+    color: white;
+
+}
+
+
+/* ARROW */
+
+#teacher-menu-arrow {
+
+    font-size: 14px;
+
+    transition: transform 0.25s ease;
+
+}
+
+
+/* SUBMENU */
+
+.teacher-submenu {
+
+    display: none;
+
+    list-style: none;
+
+    padding: 0 !important;
+
+    margin: 0;
+
+    background: #f8fafc;
+
+}
+
+
+/* OPEN SUBMENU */
+
+.teacher-menu.open .teacher-submenu {
+
+    display: block;
+
+}
+
+
+/* ROTATE ARROW */
+
+.teacher-menu.open #teacher-menu-arrow {
+
+    transform: rotate(180deg);
+
+}
+
+
+/* SUBMENU ITEMS */
+
+.teacher-submenu li {
+
+    padding: 15px 22px 15px 42px !important;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+
+    background: #f8fafc;
+
+}
+
+
+/* SUBMENU HOVER */
+
+.teacher-submenu li:hover {
+
+    background: #e8f0ff;
+
+    color: #2563EB;
+
+}
+
+
+/* ACTIVE SUBMENU */
+
+.teacher-submenu li.active {
+
+    background: #2563EB;
+
+    color: white;
+
+}
+
+
+/* ASSIGNMENT PAGE */
+
+.teacher-page-header {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+
+    margin-bottom: 25px;
+
+}
+
+
+.teacher-page-header h1 {
+
+    font-size: 32px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.teacher-page-header p {
+
+    color: #6b7280;
+
+    font-size: 16px;
+
+}
+
+
+/* ASSIGNMENT GRID */
+
+.teacher-assignment-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(350px, 1fr));
+
+    gap: 20px;
+
+}
+
+
+/* ASSIGNMENT CARD */
+
+.teacher-assignment-card {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+
+    transition: 0.25s ease;
+
+}
+
+
+.teacher-assignment-card:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+
+}
+
+
+/* CARD HEADER */
+
+.teacher-assignment-card-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    margin-bottom: 22px;
+
+}
+
+
+.teacher-assignment-card-header h2 {
+
+    margin: 0 0 6px 0;
+
+    font-size: 23px;
+
+}
+
+
+.teacher-assignment-card-header p {
+
+    margin: 0;
+
+    color: #6b7280;
+
+    font-size: 14px;
+
+}
+
+
+/* STATUS */
+
+.assignment-status {
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.assignment-status.assigned {
+
+    background: #dcfce7;
+
+    color: #15803d;
+
+}
+
+
+.assignment-status.unassigned {
+
+    background: #fef3c7;
+
+    color: #b45309;
+
+}
+
+
+/* LABEL */
+
+.teacher-assignment-card label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: 600;
+
+    color: #374151;
+
+}
+
+
+/* SELECT */
+
+.teacher-assignment-select {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 10px;
+
+    background: white;
+
+    font-size: 15px;
+
+    outline: none;
+
+}
+
+
+.teacher-assignment-select:focus {
+
+    border-color: #2563EB;
+
+    box-shadow:
+        0 0 0 3px rgba(37,99,235,0.12);
+
+}
+
+
+/* BUTTON AREA */
+
+.teacher-assignment-actions {
+
+    margin-top: 18px;
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+}
+
+
+/* SAVE BUTTON */
+
+.teacher-save-btn {
+
+    padding: 11px 20px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #2563EB;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+
+.teacher-save-btn:hover {
+
+    background: #1D4ED8;
+
+}
+
+
+/* EDIT BUTTON */
+
+.teacher-edit-btn {
+
+    padding: 11px 20px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #EFF6FF;
+
+    color: #2563EB;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+
+.teacher-edit-btn:hover {
+
+    background: #dbeafe;
+
+}
+
+
+/* ASSIGNED TEACHER */
+
+.assigned-teacher-name {
+
+    padding: 13px 15px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 10px;
+
+    font-weight: 600;
+
+    color: #1f2937;
+
+}
+
+
+/* MULTIPLE CLASS CHECKBOXES */
+
+.teacher-class-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(160px, 1fr));
+
+    gap: 12px;
+
+    margin-top: 15px;
+
+}
+
+
+.teacher-class-option {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 13px;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    background: #f8fafc;
+
+}
+
+
+.teacher-class-option:hover {
+
+    border-color: #2563EB;
+
+    background: #eff6ff;
+
+}
+
+
+.teacher-class-option input {
+
+    width: 17px;
+
+    height: 17px;
+
+}
+
+
+/* EMPTY / LOADING */
+
+.teacher-empty-state {
+
+    background: white;
+
+    padding: 50px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    color: #6b7280;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:700px) {
+
+    .teacher-assignment-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
