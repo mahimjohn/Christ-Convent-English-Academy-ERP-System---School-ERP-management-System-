@@ -98,10 +98,11 @@ loginBtn.addEventListener("click", async () => {
 
         // Check Role
 
-        const role = userData.role;
+        const role = userData.Role;
 
 
         // Redirect According To Role
+
 
 
         if (role === "Admin") {
