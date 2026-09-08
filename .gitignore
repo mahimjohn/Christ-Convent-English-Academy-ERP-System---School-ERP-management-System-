@@ -1,24 +1,88 @@
-# Logs
-logs
+# ============================================================
+# CCEA HRMS - Git Ignore
+# ============================================================
+
+# ------------------------------------------------------------
+# PYTHON PIPELINE
+# ------------------------------------------------------------
+# The complete Python pipeline must NOT be uploaded to GitHub.
+Python/
+
+# ------------------------------------------------------------
+# ENVIRONMENT FILES / SECRETS
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# Firebase / Google service-account credentials
+**/firebase-service-account*.json
+**/*firebase-adminsdk*.json
+**/service-account*.json
+**/google-credentials*.json
+**/firebase.json
+
+# UDISE authentication/session data
+**/chrome_profile/
+**/chrome_profile_*/
+**/browser_storage_state*.json
+**/storage_state*.json
+**/*auth*.json
+
+# ------------------------------------------------------------
+# PYTHON VIRTUAL ENVIRONMENTS / CACHE
+# ------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ------------------------------------------------------------
+# GENERATED / TEMPORARY FILES
+# ------------------------------------------------------------
 *.log
+.ipynb_checkpoints/
+
+# ------------------------------------------------------------
+# NODE / JAVASCRIPT DEPENDENCIES
+# ------------------------------------------------------------
+node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# ------------------------------------------------------------
+# BUILD OUTPUT
+# ------------------------------------------------------------
+dist/
+build/
+coverage/
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+# ------------------------------------------------------------
+# EDITORS / IDEs
+# ------------------------------------------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# ------------------------------------------------------------
+# OPERATING SYSTEM
+# ------------------------------------------------------------
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+.Spotlight-V100
+.Trashes
+
+# ------------------------------------------------------------
+# LOCAL / TEMPORARY FILES
+# ------------------------------------------------------------
+*.local
+*.tmp
+*.temp
+*.swp
+*.swo
