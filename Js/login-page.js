@@ -100,6 +100,9 @@ loginBtn.addEventListener("click", async () => {
 
         const role = userData.role || userData.Role;
 
+        console.log("User Data:", userData);
+        console.log("User Role:", role);
+
 
         // Redirect According To Role
 
